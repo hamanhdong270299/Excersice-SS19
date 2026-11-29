@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Management</title>
+  <link rel="stylesheet" href="ex2.css">
+</head>
+<body>
+  <main class="task-app">
+    <h1>Task Management</h1>
+
+    <form id="task-form" class="task-form">
+      <input id="content" name="content" type="text" placeholder="Content" required>
+      <input id="due-date" name="dueDate" type="date" required>
+      <select id="status" name="status" required>
+        <option value="" disabled selected>Choose status</option>
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+      </select>
+      <input id="assigned-to" name="assignedTo" type="text" placeholder="Username" required>
+      <div class="form-actions">
+        <button id="submit-button" class="submit-button" type="submit">Submit</button>
+        <button id="cancel-edit" class="cancel-button" type="button" hidden>Cancel</button>
+      </div>
+    </form>
+    <p id="form-message" class="form-message"></p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Content</th>
+            <th>Due date</th>
+            <th>Status</th>
+            <th>Assigned to</th>
+            <th colspan="2">Action</th>
+          </tr>
+        </thead>
+        <tbody id="task-list"></tbody>
+      </table>
+      <p id="empty-state" class="empty-state" hidden>No tasks yet. Add one above.</p>
+    </div>
+  </main>
+  <script src="ex2.js"></script>
+</body>
+</html>
