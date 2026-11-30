@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="ex4.css" />
+  </head>
+  <body>
+    <main class="todo-card">
+      <h1 id="page-title">Todo App</h1>
+      <form class="todo-form" id="todo-form">
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="Add your new todo"
+          autocomplete="off"
+          maxlength="200"
+          required
+        />
+        <button class="add-button" type="submit"><span>+</span></button>
+      </form>
+      <ul class="todo-list" id="todo-list"></ul>
+      <footer class="todo-footer">
+        <p id="task-count">You have 0 pending tasks</p>
+        <button class="clear-button" id="clear-button" type="button">
+          Clear All
+        </button>
+      </footer>
+    </main>
+    <script src="ex4.js" defer></script>
+  </body>
+</html>
