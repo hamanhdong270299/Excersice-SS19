@@ -1,0 +1,99 @@
+* { box-sizing: border-box; }
+
+:root { font-family: Arial, Helvetica, sans-serif; color: #fff; }
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 8px 18px 48px;
+  background: #38204f;
+}
+button, input { font: inherit; }
+button { cursor: pointer; }
+.bookmark-app { width: min(100%, 1000px); margin: 0 auto; }
+.open-modal-button {
+  display: block;
+  margin: 0 auto 14px;
+  padding: 15px 29px;
+  border: 0;
+  border-radius: 3px;
+  background: #171020;
+  color: #fff;
+  font-size: 21px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px #130c1b70;
+}
+.open-modal-button:hover { background: #120c18; }
+.bookmark-list { display: flex; flex-wrap: wrap; gap: 12px; }
+.bookmark-card {
+  position: relative;
+  width: calc((100% - 12px) / 2);
+  min-height: 62px;
+  border-radius: 4px;
+  background: #171020;
+  box-shadow: 0 2px 8px #130c1b70;
+  transition: background .15s, transform .15s;
+}
+.bookmark-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 62px;
+  padding: 14px 38px 14px 16px;
+  color: #eee;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 700;
+}
+.bookmark-card:hover { background: #2b1b3b; transform: translateY(-2px); }
+.bookmark-favicon { width: 16px; height: 16px; object-fit: contain; flex: 0 0 16px; }
+.bookmark-letter { display: grid; width: 16px; height: 16px; place-items: center; flex: 0 0 16px; border-radius: 50%; background: #7653a6; color: white; font-size: 11px; }
+.delete-bookmark {
+  position: absolute;
+  top: 4px;
+  right: 7px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #bbb;
+  font-size: 21px;
+  line-height: 1;
+}
+.delete-bookmark:hover { color: white; }
+.modal-backdrop {
+  position: fixed;
+  z-index: 2;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(11 7 17 / 66%);
+}
+.modal-backdrop.is-hidden { display: none; }
+.bookmark-modal {
+  width: min(100%, 365px);
+  overflow: hidden;
+  background: #f4f2f5;
+  color: #25202b;
+  box-shadow: 0 3px 12px #0008;
+}
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 39px;
+  padding: 6px 10px;
+  background: #8057b1;
+  color: white;
+}
+.modal-header h1 { margin: 0; font-size: 15px; font-weight: 600; }
+.close-modal { padding: 0; border: 0; background: transparent; color: white; font-size: 25px; font-weight: 700; line-height: 1; }
+#bookmark-form { display: flex; flex-direction: column; padding: 13px 14px 14px; }
+#bookmark-form label { margin: 0 0 2px; color: #8061a5; font-size: 12px; }
+#bookmark-form input { width: 100%; height: 23px; margin-bottom: 7px; padding: 2px 5px; border: 2px solid #a786c8; border-radius: 5px; background: #fff; color: #201b26; outline: none; }
+#bookmark-form input:focus { border-color: #7143a8; box-shadow: 0 0 0 2px #a786c833; }
+.save-button { align-self: flex-start; min-width: 73px; margin-top: 5px; padding: 5px 15px; border: 0; border-radius: 4px; background: #8057b1; color: white; font-size: 12px; }
+.save-button:hover { background: #6d469e; }
+@m

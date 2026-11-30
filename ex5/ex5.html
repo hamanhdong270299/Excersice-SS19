@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmark Manager</title>
+  <link rel="stylesheet" href="ex5.css">
+</head>
+<body>
+  <main class="bookmark-app">
+    <button class="open-modal-button" id="open-modal" type="button">ADD BOOKMARK</button>
+    <section class="bookmark-list" id="bookmark-list"></section>
+  </main>
+
+  <div class="modal-backdrop" id="modal-backdrop">
+    <section class="bookmark-modal">
+      <header class="modal-header">
+        <h1>Add Bookmark</h1>
+        <button class="close-modal" id="close-modal" type="button">×</button>
+      </header>
+      <form id="bookmark-form">
+        <label for="website-name">Website Name</label>
+        <input id="website-name" name="websiteName" type="text" maxlength="60" required>
+        <label for="website-url">Website URL</label>
+        <input id="website-url" name="websiteUrl" type="url" placeholder="https://example.com" required>
+        <button class="save-button" type="submit">Save</button>
+      </form>
+    </section>
+  </div>
+  <script src="ex5.js" defer></script>
+</body>
+</html>
